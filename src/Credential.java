@@ -402,9 +402,9 @@ class Account
         }
 
         System.out.println("\nSelect Surgery Type:");
-        System.out.println("1- Minor Surgery ($1500)");
-        System.out.println("2- Major Surgery ($4000)");
-        System.out.println("3- Emergency Surgery ($6500)");
+        System.out.println("1- Minor Surgery (1500)");
+        System.out.println("2- Major Surgery (4000)");
+        System.out.println("3- Emergency Surgery (6500)");
         int surgChoice = MainSystem.GetChoice("Choose: ", 1, 3);
 
         String surgeryName = "";

@@ -47,7 +47,6 @@ public class Main
 
         Nurse n1 = new Nurse("Hadayat Ashraf", 4500.0, new Account("hadayat", "1234"));
         Nurse n2 = new Nurse("Rahma Wael", 4500.0, new Account("rahma", "1234"));
-        Nurse n3 = new Nurse("Marwa Hussien", 4500.0, new Account("marwa", "1234"));
 
         DataBase.AddEmployee(admin);
         DataBase.AddEmployee(d1);
@@ -56,7 +55,6 @@ public class Main
         DataBase.AddEmployee(d4);
         DataBase.AddEmployee(n1);
         DataBase.AddEmployee(n2);
-        DataBase.AddEmployee(n3);
 
         Patient p1 = new Patient("Karim Mahmoud", "High blood pressure", d1, DataBase.rooms[0]);
         Patient p2 = new Patient("Nour Ibrahim", "Migraine and dizziness", d2);

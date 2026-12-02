@@ -30,7 +30,7 @@ public class Surgery
             Patient: %s (ID: %d)
             Doctor: Dr. %s
             Room: #%d
-            Cost: $%.2f
+            Cost: %.2f
             """, id, surgery_type, patient.name, patient.id, doctor.name, room.roomNumber, cost);
 
         System.out.println(info);

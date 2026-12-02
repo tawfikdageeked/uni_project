@@ -118,12 +118,15 @@ class Room {
 
     // Rooms are sorted by selection sort
     public static void sortRooms(Room[] rooms) {
-        for (int i = 0; i < rooms.length - 1; i++) {
+        for (int i = 0; i < rooms.length - 1; i++)
+        {
             int bestIdx = i;
 
-            for (int j = i + 1; j < rooms.length; j++) {
+            for (int j = i + 1; j < rooms.length; j++)
+            {
                 if ((rooms[j].isFree && !rooms[bestIdx].isFree) ||
-                    (rooms[j].isFree == rooms[bestIdx].isFree && rooms[j].roomNumber < rooms[bestIdx].roomNumber)) {
+                    (rooms[j].isFree == rooms[bestIdx].isFree && rooms[j].roomNumber < rooms[bestIdx].roomNumber))
+                {
                     bestIdx = j;
                 }
             }
